@@ -1,0 +1,132 @@
+.header {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  padding: 18px 40px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.24);
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  gap: 5px;
+  text-decoration: none;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+}
+
+.desktopNav a {
+  color: #ffffff;
+  font-weight: 500;
+  position: relative;
+  text-decoration: none;
+}
+
+.desktopNav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #ff0066;
+}
+
+.desktopNav a:hover::after {
+  width: 100%;
+}
+
+.cvButton,
+.mobileCv {
+  padding: 12px 22px;
+  border-radius: 5px;
+  border: 0;
+  color: rgb(255, 0, 89);
+  background: linear-gradient(to right bottom, #0b1523, #272626);
+  box-shadow: 0 0 20px rgba(63, 3, 3, 0.5);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #ff0066;
+  font-size: 28px;
+  margin-left: auto;
+  line-height: 1;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1030;
+  border: 0;
+  background: rgba(2, 6, 23, 0.7);
+}
+
+.mobileNav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1040;
+  width: min(82vw, 320px);
+  height: 100vh;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+
+  box-shadow: 18px 0 45px rgba(0, 0, 0, 0.42);
+}
+
+.mobileBrand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+
+  margin-bottom: 16px;
+}
+
+.mobileNav a {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+
+}
+
+.mobileCv {
+  margin-top: 12px;
+}
+
+@media (max-width: 991px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .desktopNav {
+    display: none;
+  }
+
+  .toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

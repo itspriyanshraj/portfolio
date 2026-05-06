@@ -1,0 +1,169 @@
+.container {
+    min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    overflow-x: clip;
+}
+
+.left {
+    box-shadow: 0 10px 20px rgba(82, 80, 80, 0.5);
+    padding: 40px;
+    border-radius: 4px;
+    background: #111827; 
+    display: flex;
+    flex-direction: column;
+}
+
+.formBox {
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    background: #090a0b;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.left span, .formBox span {
+    color: #f9004d;
+    font-weight: bold;
+}
+
+.left p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.pic {
+    display: flex;
+    justify-content: center;
+}
+
+.pic img {
+    max-width: 320px;
+    height: auto;
+}
+
+.info h3 {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.formBox h3 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 38px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows form to fill space so buttons align */
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.field label {
+    margin-bottom: 5px;
+    color: #e0e0e0;
+}
+
+.field input,
+.field textarea {
+    padding: 12px;
+    border-radius: 3px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #ffffff;
+    background: #191B1E;
+}
+
+.field textarea {
+    height: 100px;
+    resize: none;
+}
+
+.submit {
+    margin-top: auto;
+    padding: 15px;
+    border-radius: 4px;
+    border: none;
+    background: #f9004d;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit:hover {
+    background: white;
+    color: #f9004d;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.socials {
+    gap: 20px;
+    display: flex;
+    margin-top: 20px;
+}
+
+.socials a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    box-shadow: 0 0px 20px rgba(255, 255, 255, 0.2);
+    font-size: 20px;
+}
+
+.socials a:hover {
+    color: #f30035;
+}
+
+/* Small Screen Adjustments */
+@media (max-width: 991px) {
+    .container {
+        padding: 40px 15px;
+    }
+    
+    .left, .formBox {
+        padding: 30px 20px;
+        height: auto !important; /* Allow natural height on stack */
+    }
+
+    .formBox h3 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .pic img {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .socials a {
+        width: 40px;
+        height: 40px;
+    }
+}
