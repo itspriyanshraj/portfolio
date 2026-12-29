@@ -12,7 +12,9 @@ const footerLinks = [
   { label: "Skills", href: "/skills" },
   { label: "Education", href: "/education" },
   { label: "Projects", href: "/projects" },
+  { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
+  { label: "Sitemap", href: "/sitemap.html" },
 ];
 
 const Footer = () => {
@@ -41,7 +43,7 @@ const Footer = () => {
           <div className={styles.column}>
             <h3>Quick Links</h3>
             <ul>
-              {footerLinks.slice(0, 7).map((link) => (
+              {footerLinks.slice(0, 5).map((link) => (
                 <li key={link.href}>
                   <Link href={link.href}>{link.label}</Link>
                 </li>
@@ -52,7 +54,7 @@ const Footer = () => {
           <div className={styles.column}>
             <h3>Pages</h3>
             <ul>
-              {footerLinks.slice(4).map((link) => (
+              {footerLinks.slice(5).map((link) => (
                 <li key={link.href}>
                   <Link href={link.href}>{link.label}</Link>
                 </li>
